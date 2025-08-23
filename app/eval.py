@@ -14,7 +14,7 @@ What this script does
 
 How to run
 ----------
-python eval.py --data demo/hydrostatic.xlsx --eval demo/eval.jsonl --top_k 5
+python eval.py --data demo/hydrostatic_sample.xlsx --eval demo/eval.jsonl --top_k 5
 
 """
 from __future__ import annotations

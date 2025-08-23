@@ -71,7 +71,11 @@ def format_answer(user_question: str, result, metadata: Optional[Dict[str, Any]]
     prov = getattr(result, "provenance", {}) or {}
 
     if df is None or df.empty:
-        cols = [c for c in (metadata or {}).get("columns", [])] or [c for c in df.columns]
+        col_dicts = (metadata or {}).get("columns", [])
+        if col_dicts and isinstance(col_dicts[0], dict):
+            cols = [c.get("name") for c in col_dicts]
+        else:
+            cols = [str(c) for c in col_dicts] 
         hint = f"I couldn't find matching rows. Try specifying a filter on: {', '.join(cols[:8])}"
         return hint
 
