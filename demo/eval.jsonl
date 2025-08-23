@@ -1,0 +1,9 @@
+{"query": "displacement at draught about 11.98 m", "expect_row_ids": [21]}
+{"query": "displacement at draught about 14.95 m", "expect_row_ids": [50]}
+{"query": "displacement at draught about 17.92 m", "expect_row_ids": [80]}
+{"query": "TPC at draught 12.97 m", "expect_row_ids": [31]}
+{"query": "TPC at draught 16.93 m", "expect_row_ids": [70]}
+{"query": "LCB between 148.96 m and 149.66 m", "expect_row_ids": [26, 27, 28, 29, 30, 31, 32, 33, 34, 35]}
+{"query": "row with maximum displacement", "expect_row_ids": [100]}
+{"query": "MCT near 3129.360 tm/cm", "expect_row_ids": [41]}
+{"query": "At draught 15.94 m, what are displacement and LCB?", "expect_row_ids": [60]}

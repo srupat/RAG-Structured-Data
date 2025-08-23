@@ -1,0 +1,120 @@
+{
+  "file_name": "hydrostatic_sample.xlsx",
+  "file_sha256": "e8ba8df6d984420ebbeec53d7c0da28db97e72a8cfe092300ee2e40dc0abbffe",
+  "n_rows": 100,
+  "n_cols": 10,
+  "columns": [
+    {
+      "name": "__row_id",
+      "original_name": "__row_id",
+      "dtype": "int64",
+      "unit": null,
+      "non_null": 100,
+      "nulls": 0,
+      "min": 1.0,
+      "max": 100.0,
+      "unique": null
+    },
+    {
+      "name": "draught",
+      "original_name": "draught",
+      "dtype": "float64",
+      "unit": "m",
+      "non_null": 100,
+      "nulls": 0,
+      "min": 10.0,
+      "max": 19.9,
+      "unique": null
+    },
+    {
+      "name": "disp",
+      "original_name": "disp",
+      "dtype": "float64",
+      "unit": "t",
+      "non_null": 100,
+      "nulls": 0,
+      "min": 35000.0,
+      "max": 2038443.2,
+      "unique": null
+    },
+    {
+      "name": "dispm",
+      "original_name": "dispm",
+      "dtype": "float64",
+      "unit": "t",
+      "non_null": 100,
+      "nulls": 0,
+      "min": 35013.9,
+      "max": 2038060.6,
+      "unique": null
+    },
+    {
+      "name": "volt",
+      "original_name": "volt",
+      "dtype": "float64",
+      "unit": "m3",
+      "non_null": 100,
+      "nulls": 0,
+      "min": 34146.3,
+      "max": 1988725.1,
+      "unique": null
+    },
+    {
+      "name": "lca",
+      "original_name": "lca",
+      "dtype": "float64",
+      "unit": "m",
+      "non_null": 100,
+      "nulls": 0,
+      "min": 145.0,
+      "max": 146.03,
+      "unique": null
+    },
+    {
+      "name": "lcb",
+      "original_name": "lcb",
+      "dtype": "float64",
+      "unit": "m",
+      "non_null": 100,
+      "nulls": 0,
+      "min": 148.53,
+      "max": 149.8,
+      "unique": null
+    },
+    {
+      "name": "mct",
+      "original_name": "mct",
+      "dtype": "float64",
+      "unit": "tm/cm",
+      "non_null": 100,
+      "nulls": 0,
+      "min": 2900.0,
+      "max": 3591.0,
+      "unique": null
+    },
+    {
+      "name": "tpc",
+      "original_name": "tpc",
+      "dtype": "float64",
+      "unit": "t/cm",
+      "non_null": 100,
+      "nulls": 0,
+      "min": 120.0,
+      "max": 147.6,
+      "unique": null
+    },
+    {
+      "name": "cb",
+      "original_name": "CB (-)",
+      "dtype": "float64",
+      "unit": "-",
+      "non_null": 100,
+      "nulls": 0,
+      "min": 0.78,
+      "max": 0.7966,
+      "unique": null
+    }
+  ],
+  "primary_key": "__row_id",
+  "notes": "Units parsed from headers like 'Draft (m)'. Column names normalized to snake_case."
+}
