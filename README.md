@@ -1,5 +1,4 @@
 # RAG-Structured-Data
----
 Retreival-Augmented Generation (RAG) stack that allows a user to have a conversational interface over structured datasets such as Excel files, CSVs or JSONs -- without summarizing or losing granularity of the original data.
 
 Features
